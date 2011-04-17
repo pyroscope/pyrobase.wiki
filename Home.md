@@ -10,6 +10,8 @@ Links:
 
 * [PyPI](http://pypi.python.org/pypi/pyrobase/)
 * [API docs](http://packages.python.org/pyrobase/)
+* [freshmeat.net](http://freshmeat.net/projects/pyrobase)
+* [ohloh.net](https://www.ohloh.net/p/pyrobase)
 
 ## INSTALLATION
 
