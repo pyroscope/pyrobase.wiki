@@ -29,8 +29,8 @@ First, check out the source:
     cd ~/src/pyrobase
 ```
 
-You are strongly encouraged to build within a virtualenv, if your
-host has the "python-virtualenv" package installed this is simply done by
+You are strongly encouraged to build within a virtualenv. If your
+machine has the "python-virtualenv" package installed, this is simply done by:
 
 ```bash
     virtualenv --no-site-packages $(pwd)
